@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Megamart</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <p>Welcome to worldwide Megamart!</p>
+        <div class="header-top-right">
+          <span
+            ><i class="fa-solid fa-location-dot"></i> Deliver to
+            <strong>423651</strong></span
+          >
+          <span><i class="fa-solid fa-truck"></i> Track your order</span>
+          <span><i class="fa-solid fa-tag"></i> All Offers</span>
+        </div>
+      </div>
+
+      <div class="header-main">
+        <div class="header-left">
+          <div class="header-logo">
+            <i class="fa-solid fa-bars menu-toggle"></i>
+            <img src="./assets/logo.png" alt="MegaMart Logo" />
+          </div>
+          <div class="search-bar">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search essentials, groceries and more..."
+            />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+        <div class="header-icons">
+          <div class="icon-link wishlist-icon">
+            <i class="fa-regular fa-heart"></i>
+            <span>Wishlist</span>
+            <span class="wishlist-count">0</span>
+          </div>
+          <div class="icon-link cart-container">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+            <span class="cart-count">0</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="#">Groceries <i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href="#"
+              >Premium Fruits <i class="fa-solid fa-angle-down"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#"
+              >Home & Kitchen <i class="fa-solid fa-angle-down"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#">Fashion <i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href="#">Electronics <i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href="#">Beauty <i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href="#"
+              >Home Improvement <i class="fa-solid fa-angle-down"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#"
+              >Sports, Toys & Luggage <i class="fa-solid fa-angle-down"></i
+            ></a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="overlay"></div>
+      <div class="mobile-nav">
+        <div class="mobile-nav-header">
+          <img src="./assets/logo.png" alt="MegaMart Logo" />
+          <i class="fas fa-times close-menu"></i>
+        </div>
+        <ul class="mobile-nav-links">
+          <li>
+            <a href="#">Groceries <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#">Premium Fruits <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#">Home & Kitchen <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#">Fashion <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#">Electronics <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#">Beauty <i class="fas fa-chevron-right"></i></a>
+          </li>
+          <li>
+            <a href="#"
+              >Home Improvement <i class="fas fa-chevron-right"></i
+            ></a>
+          </li>
+          <li>
+            <a href="#"
+              >Sports, Toys & Luggage <i class="fas fa-chevron-right"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="swiper mySwiper hero-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide banner-slide left-image">
+            <div class="banner-content">
+              <p>Best Deal Online on smart watches</p>
+              <h1>SMART WEARABLE.</h1>
+              <p>UP TO 80% OFF</p>
+            </div>
+            <div class="banner-image">
+              <img src="./assets/watch.png" alt="Smart Watch" />
+            </div>
+          </div>
+          <div class="swiper-slide banner-slide left-image">
+            <div class="banner-content">
+              <p>Newest Collection</p>
+              <h1>WIRELESS HEADPHONES.</h1>
+              <p>SHOP NOW</p>
+            </div>
+            <div class="banner-image">
+              <img src="./assets/headphones.png" alt="Headphones" />
+            </div>
+          </div>
+          <div class="swiper-slide banner-slide left-image">
+            <div class="banner-content">
+              <p>Super Sale</p>
+              <h1>ULTRA SMART TV.</h1>
+              <p>SAVE UP TO $500</p>
+            </div>
+            <div class="banner-image">
+              <img src="./assets/smarttv.png" alt="Smart TV" />
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <section class="product-section">
+        <div class="section-header">
+          <h3>Grab the best deal on <span>Smartphones</span></h3>
+          <a href="#" class="view-all"
+            >View All <i class="fas fa-chevron-right"></i
+          ></a>
+        </div>
+        <div class="product-grid" id="product-list">
+          <div
+            class="product-card"
+            data-id="1"
+            data-name="Galaxy S22 Ultra"
+            data-price="32999"
+            data-old-price="74999"
+            data-image="./assets/img1.png"
+          >
+            <div class="product-discount">-56% OFF</div>
+            <div class="product-image-container">
+              <i class="fas fa-heart like-icon"></i>
+              <img src="./assets/img1.png" alt="Galaxy S22 Ultra" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Galaxy S22 Ultra</p>
+              <p class="product-price">
+                ₹32999 <span class="old-price">₹74999</span>
+              </p>
+              <p class="product-save">Save - ₹32999</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div
+            class="product-card"
+            data-id="2"
+            data-name="Galaxy M13 (4GB | 64 GB )"
+            data-price="10499"
+            data-old-price="14999"
+            data-image="./assets/img2.png"
+          >
+            <div class="product-discount">-56% OFF</div>
+            <div class="product-image-container">
+              <i class="fas fa-heart like-icon"></i>
+              <img src="./assets/img2.png" alt="Galaxy M13" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Galaxy M13 (4GB | 64 GB )</p>
+              <p class="product-price">
+                ₹10499 <span class="old-price">₹14999</span>
+              </p>
+              <p class="product-save">Save - ₹4500</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div
+            class="product-card"
+            data-id="3"
+            data-name="Galaxy M33 (4GB | 64 GB )"
+            data-price="16999"
+            data-old-price="24999"
+            data-image="./assets/img3.png"
+          >
+            <div class="product-discount">-56% OFF</div>
+            <div class="product-image-container">
+              <i class="fas fa-heart like-icon"></i>
+              <img src="./assets/img3.png" alt="Galaxy M33" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Galaxy M33 4GB | 64 GB</p>
+              <p class="product-price">
+                ₹16999 <span class="old-price">₹24999</span>
+              </p>
+              <p class="product-save">Save - ₹8000</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div
+            class="product-card"
+            data-id="4"
+            data-name="Galaxy M53 (4GB | 64 GB )"
+            data-price="31999"
+            data-old-price="40999"
+            data-image="./assets/img4.png"
+          >
+            <div class="product-discount">-56% OFF</div>
+            <div class="product-image-container">
+              <i class="fas fa-heart like-icon"></i>
+              <img src="./assets/img4.png" alt="Galaxy M53" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Galaxy M53 4GB | 64 GB</p>
+              <p class="product-price">
+                ₹31999 <span class="old-price">₹40999</span>
+              </p>
+              <p class="product-save">Save - ₹9000</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section">
+        <div class="section-header">
+          <h3>Shop From <span>Top Categories</span></h3>
+          <a href="#" class="view-all"
+            >View All <i class="fas fa-chevron-right"></i
+          ></a>
+        </div>
+        <div class="category-grid">
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img1.png" alt="Mobile" />
+            </div>
+            <p>Mobile</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img6.png" alt="Cosmetics" />
+            </div>
+            <p>Cosmetics</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img7.png" alt="Electronics" />
+            </div>
+            <p>Electronics</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img8.png" alt="Furniture" />
+            </div>
+            <p>Furniture</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/watch.png" alt="Watches" />
+            </div>
+            <p>Watches</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img9.png" alt="Decor" />
+            </div>
+            <p>Decor</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon-container">
+              <img src="./assets/img10.png" alt="Accessories" />
+            </div>
+            <p>Accessories</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="brand-deals-section">
+        <div class="section-header">
+          <div class="section-header-left">
+            <h3>Top Electronics <span>Brands</span></h3>
+          </div>
+          <a href="#" class="view-all"
+            >View All <i class="fas fa-chevron-right"></i
+          ></a>
+        </div>
+        <div class="brand-deals-slider">
+          <div class="brand-slider-wrapper">
+            <div class="brand-card">
+              <a href="#">
+                <div class="brand-info">
+                  <p>IPHONE</p>
+                  <img src="./assets/iphonelogo.png" alt="iPhone Logo" />
+                  <h3>UP TO 80% OFF</h3>
+                </div>
+                <div class="brand-image">
+                  <img src="./assets/iphone.png" alt="iPhone 14" />
+                </div>
+              </a>
+            </div>
+            <div class="brand-card">
+              <a href="#">
+                <div class="brand-info">
+                  <p>REALME</p>
+                  <img src="./assets/relamelogo.png" alt="Realme Logo" />
+                  <h3>UP TO 80% OFF</h3>
+                </div>
+                <div class="brand-image">
+                  <img src="./assets/realme.png" alt="Realme Phone" />
+                </div>
+              </a>
+            </div>
+            <div class="brand-card">
+              <a href="#">
+                <div class="brand-info">
+                  <p>XIAOMI</p>
+                  <img src="./assets/me-logo.png" alt="Xiaomi Logo" />
+                  <h3>UP TO 80% OFF</h3>
+                </div>
+                <div class="brand-image">
+                  <img src="./assets/xeomi.png" alt="Xiaomi Phone" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="daily-essentials-section">
+        <div class="section-header">
+          <h3>Daily <span>Essentials</span></h3>
+          <a href="#" class="view-all"
+            >View All <i class="fas fa-chevron-right"></i
+          ></a>
+        </div>
+        <div class="essentials-grid">
+          <div class="essential-card">
+            <img src="./assets/img11.png" alt="Daily Essentials" />
+            <div class="card-info">
+              <h4>Daily Essentials</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+          <div class="essential-card">
+            <img src="./assets/img12.png" alt="Vegetables" />
+            <div class="card-info">
+              <h4>Vegetables</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+          <div class="essential-card">
+            <img src="./assets/img13.png" alt="Fruits" />
+            <div class="card-info">
+              <h4>Fruits</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+          <div class="essential-card">
+            <img src="./assets/img14.png" alt="Strowberry" />
+            <div class="card-info">
+              <h4>Strowberry</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+          <div class="essential-card">
+            <img src="./assets/img15.png" alt="Mango" />
+            <div class="card-info">
+              <h4>Mango</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+          <div class="essential-card">
+            <img src="./assets/img16.png" alt="Cherry" />
+            <div class="card-info">
+              <h4>Cherry</h4>
+              <p>UP TO 50% OFF</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="wishlist-modal" class="modal from-right">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Your Wishlist</h2>
+          <span class="close-btn">&times;</span>
+        </div>
+        <div class="modal-body wishlist-items">
+          <p class="empty-message">Sizning sevimlilar ro'yxatingiz bo'sh.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="cart-modal" class="modal from-right">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Your Cart</h2>
+          <span class="close-btn">&times;</span>
+        </div>
+        <div class="modal-body cart-items">
+          <p class="empty-message">Sizning savatingiz bo'sh.</p>
+        </div>
+        <div class="modal-footer">
+          <div class="cart-total">
+            <p>Total: <span id="cart-total-price">₹0</span></p>
+          </div>
+          <button class="clear-cart-btn">Clear</button>
+          <button class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-col">
+          <h2 class="logo">MegaMart</h2>
+          <h3>Contact Us</h3>
+          <p>
+            <i class="fab fa-whatsapp"></i> Whats App <br /><a
+              href="tel:+12029182132"
+              >+1 202-918-2132</a
+            >
+          </p>
+          <p>
+            <i class="fas fa-phone"></i> Call Us <br /><a
+              href="tel:+12029182132"
+              >+1 202-918-2132</a
+            >
+          </p>
+
+          <h3>Download App</h3>
+          <div class="app-links">
+            <img src="./assets/iphoned.png" alt="App Store" />
+            <img src="./assets/samsung.png" alt="Google Play" />
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Most Popular Categories</h3>
+          <ul>
+            <li><a href="#">Staples</a></li>
+            <li><a href="#">Beverages</a></li>
+            <li><a href="#">Personal Care</a></li>
+            <li><a href="#">Home Care</a></li>
+            <li><a href="#">Baby Care</a></li>
+            <li><a href="#">Vegetables & Fruits</a></li>
+            <li><a href="#">Snacks & Foods</a></li>
+            <li><a href="#">Dairy & Bakery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Customer Services</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">E-waste Policy</a></li>
+            <li><a href="#">Cancellation & Return Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2022 All rights reserved. Reliance Retail Ltd.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
